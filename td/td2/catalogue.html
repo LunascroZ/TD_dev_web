@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Gestionnaire de Stock</title>
+    <link rel="stylesheet" href="style2.css">
+    <script src="script2.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav></nav>
+        <h1>Gestionnaire de Stock</h1>
+        <input type="search" placeholder="Rechercher un produit…">
+        </header>
+        <section>
+            <br>
+            <article>
+                <img src="objet1.png" alt="Pas trouvé" title="Ps5" height="200" width="300">
+                <h3>PS5</h3>
+                <p>Super console dernière génération de Sony</p>
+                <p>Prix : 499€99</p>
+                <p>Statut : En stock</p>
+            </article>
+            <article>
+                <img src="objet2.png" alt="Pas trouvé" title="Switch 2" height="200" width="250">
+                <h3>Switch 2</h3>
+                <p>Super console dernière génération de Nintendo</p>
+                <p>Prix : 399€99</p>
+                <p>Statut : RUPTURE</p>
+            </article>
+            <article>
+                <img src="objet3.png" alt="Pas trouvé" title="Ayn Thor" height="200" width="250">
+                <h3>Ayn Thor</h3>
+                <p>Future du Gaming</p>
+                <p>Prix : 499€99</p>
+                <p>Statue: Reste 3 en stock…</p>
+            </article>
+        </section>
+
+        <div class="ajout">
+            <h2>Ajouter un article au catalogue</h2>
+            <form method="post" id="catalogue"> 
+                <p>Nom de l'article</p>
+                <input type="text" name="nom" placeholder="Nom Article">
+                <p>Description</p>
+                <input type="text" name="description" placeholder="Ceci est une expression.">
+                <p>Prix</p>
+                <input type="number" name="prix" placeholder="0.00" step="0.01">
+                <p>Disponibilité :</p>
+        <div class="stock-options">
+            <input type="radio" id="enstock" name="stock" value="En Stock" checked>
+            <label for="enstock">En Stock</label>
+
+            <input type="radio" id="horsStock" name="stock" value="Rupture">
+            <label for="horsStock">Rupture</label>
+
+            <input type="radio" id="autre" name="stock" value="Autre">
+            <label for="autre">Autre :</label>
+            <input type="text" name="stock_precision" placeholder="Ex: 5 restants">
+        </div>
+                <button type="submit">Valider le nouvel article</button>
+            </form> 
+        </div>
+    </body>
+</html>

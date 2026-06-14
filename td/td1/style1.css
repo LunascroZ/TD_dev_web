@@ -1,0 +1,143 @@
+
+p{font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+.rule {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid black; 
+    font-family: sans-serif;
+    background-color: white;
+}
+
+.rule p, .rule label {
+    display: block; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.rule input[type="text"], .rule select {
+    width: 100%; 
+    padding: 8px;
+    border: 1px solid black;
+
+}
+
+
+.rule input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-top: 20px;
+}
+
+.rule input[type="radio"] + label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #333;
+}
+.secu{
+    margin-left: 5%;
+}
+.secu table {
+    width: 100%;            
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+.secu .th, .secu .td{
+    border: 3px solid black;
+    padding: 10px;     
+    text-align: left;
+}
+.secu th {
+    border: 3px solid black;
+    background-color: #f0f0f0;
+}
+.secu tr{
+    background-color: cyan;
+    border: 1px solid black;
+    text-align: center;
+}
+.secu td{
+    border:1px solid black
+}
+.lien{
+    margin-left: 15%;
+}
+
+.head{
+    background-color: black;
+}
+.tete{
+    display: flex;       
+    align-items: center; 
+    gap: 30%;
+    text-align: center;
+    background-color: black;
+    color:white;
+    padding: 1%;
+}
+.tete img{
+    width: 20%;
+    height: auto;
+}
+
+.lien {
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid black;
+}
+
+.lien h1 {
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    padding-left: 25%;
+}
+
+.lien h2 {
+    margin-top: 30px;
+    color: #d32f2f; 
+    font-size: 1.2em;
+    padding-left: 25%;
+}
+
+.lien p {
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-left: 5px solid #333; 
+    margin-bottom: 10px;
+    padding-left: 25%;
+}
+
+lien a {
+    display: inline-block;
+    padding: 8px 15px;
+    margin-left: 25%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.lien a:hover {
+    background-color: #444;
+    transform: scale(1.05); 
+}

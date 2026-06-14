@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+    <header>
+        <meta charset="UTF-8">
+        <title>Monitoring</title>
+    </header>
+    <head>
+        <div class="tete" ><img src="MSCorp.png" ALT="Logo de la Meilleure entreprise existante" title="MSCorp"/>
+            <h1> MSCORP - Monitoring</h1>
+        <link rel="stylesheet" type="text/css" href="style1.css">
+        <script src="script1.js" defer></script>
+    </div>
+        </head>
+
+    <body>
+        <div class="secu">
+        <h1>Alertes de Sécurité</h1>
+    <br>
+        <table>
+            <thead>
+                <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>IP Source</th>
+                <th>Type</th>
+                <th>Sévérité</th>
+                <th>Action</th>
+                <th>Supprimer</th>
+            </tr>
+            </thead>
+            <tbody id="corpsTableau">
+                <tr>
+                    <td>001</td>
+                    <td>03/05/2026</td>
+                    <td>192.168.1.1:8000</td>
+                    <td>HACKING</td>
+                    <td>Horrible</td>
+                    <td>Bloquer</td>
+                    <td>Exemple</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>30/05/2026</td>
+                    <td>127.128.0.1:88</td>
+                    <td>Scan d'intrusion</td>
+                    <td>Okay out of ten</td>
+                    <td>Autoriser</td>
+                    <td>Exemple</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+        </div>
+        <div class="rule">
+        <h1>Ajouter une règle</h1>
+
+        <form method="post" id="formSecurity">
+            <p>Port :</p>
+            <input type="text" name="IP" placeholder="0-65535" maxlength="5" >
+            <p>Date:</p>
+            <input type="date" name="date" placeholder="0.0.0.0" maxlength="15" >
+            <p>IP Source :</p>
+            <input type="text" name="IP_Source" placeholder="0.0.0.0" maxlength="15">
+            <label>Type :</label>
+            <select name="type" id="type">
+                <option value="Intrusion"> Intrusion </option>
+                <option value="Scan">Scan de port</option>
+                <option value="HACKING"> Hacking</option>
+            </select>
+            <label>Severité:</label>
+            <select name="severite" id="severite">
+                <option value="Faible">Faible</option>
+                <option value="Moyen">Moyen</option>
+                <option value="Fort">Fort</option>
+            </select>
+            <br>
+            <input type="radio" id="autorisation" name="action" value="allow">
+            <label for="autorisation">Autoriser</label>
+
+            <input type="radio" id="bloquer" name="action" value="block">
+            <label for="bloquer">Bloquer</label>
+            <button type="submit" >Ajouter</button>
+        </form>
+    </div>
+    <br>
+    <div class="lien">
+        <h1>Veille sécurité</h1>
+        <h2>Nouvelle faille détectée</h2>
+        <p>Une nouvelle faille a été détectée.</p>
+        <a href="https://tenor.com/fr/view/rickroll-roll-rick-never-gonna-give-you-up-never-gonna-gif-22954713">Voir le rapport</a>
+        <h2> La base virale vps a été mise à jour</h2>
+        <p> Pas compris ce qu'il se passe.</p>
+        <a href="https://tenor.com/fr/view/ishowspeed-reverse-smile-ishowspeed-confused-gif-17362243368421867313">Rapport de mise à jour</a>
+    </div>
+    </body>
+
+</html>
